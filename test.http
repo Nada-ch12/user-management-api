@@ -1,0 +1,13 @@
+### Créer un user
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "firstName": "Nada",
+  "lastName": "Test",
+  "email": "nada@gmail.com",
+  "password": "monmdp123"
+}
+
+### Récupérer tous les users
+GET http://localhost:8080/users
